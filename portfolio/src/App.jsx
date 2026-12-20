@@ -1,7 +1,6 @@
 import './App.css';
 import React from 'react';
 import Header from './components/Header';
-import Contact from './components/Contact';
 import About from './components/About';
 import CatchTheBug from './components/CatchTheBug';
 import Projects from './components/Projects';

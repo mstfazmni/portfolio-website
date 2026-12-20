@@ -32,7 +32,7 @@ const About = () => {
 
         const loader = new GLTFLoader();
         loader.load(
-            process.env.PUBLIC_URL + "/models/scene.gltf",
+            import.meta.env.BASE_URL + "models/scene.gltf",
             function (gltf) {
                 const object = gltf.scene;
                 object.scale.set(2.1, 2.1, 2.1);
